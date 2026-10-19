@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1016869796616",
+    "project_id": "auth-firebase-d612c",
+    "storage_bucket": "auth-firebase-d612c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016869796616:android:1c1eb3a3ebe71f6cec4abd",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIZMS1n1OzQHcSTBIRQzcD8llPpLviZUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
