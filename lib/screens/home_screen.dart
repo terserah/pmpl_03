@@ -14,6 +14,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   void initState() {
     super.initState();
+    // Menggunakan Provider.of dengan listen: false pada initState untuk memicu fetching data
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _reload();
     });
